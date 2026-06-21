@@ -1,0 +1,1 @@
+console.log("Sunrise Café Website Loaded");
